@@ -1,0 +1,16 @@
+{
+  "name": "llista-compra-express",
+  "version": "1.0.0",
+  "description": "Aplicació de llista de la compra amb Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ejs": "^3.1.9"
+  },
+  "keywords": ["express", "nodejs", "llista", "compra"],
+  "author": "Mercawoman",
+  "license": "MIT"
+}
